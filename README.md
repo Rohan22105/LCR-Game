@@ -1,6 +1,19 @@
 # LCR Game Simulation in C
 This project is a simulation of the Left-Center-Right (LCR) dice game written in C. The program simulates gameplay between multiple players using modular game logic, randomized dice rolls, and chip tracking.
 
+## Project Preview
+
+### Gameplay Logic
+![Gameplay Logic](overview_text.png)
+
+### Random Dice Roll Functions
+![Dice Roll Functions](runtest.sh.png)
+
+### Core C Implementation
+![Core C Implementation](unique.c.png)
+
+---
+
 ## Features
 - Simulates full LCR gameplay
 - Supports multiple players
